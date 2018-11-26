@@ -5,6 +5,8 @@ Every company has lots of important data to store on its servers and hard drives
 
 The best thing about the TTR Data Recovery service is that it allows you to extract all essential information from lost or damaged drives in no time. The Data Recovery San Franciscoservice allows you to regain lost data from hard drives, RAID, servers, SSD, tapes and flash media. You will have immediate access to all lost content fast and easy, and it will offer you all the value and support you want at the best prices on the market. 
 
+![](https://www.google.com/search?q=hard+Hard+Drive+Data+Recovery&rlz=1C1CHBF_enBD820BD820&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi3g4bOnfPeAhVXk3AKHQ5sCIEQ_AUIDygC&biw=1366&bih=657#imgrc=qv-B2ViBCJh6PM:)
+
 
 **How does the Data Recovery process work?**
 
