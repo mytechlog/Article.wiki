@@ -18,5 +18,5 @@ Connected to this, routine tasks like nailing a shelf, for instance that are eas
 Last but definitely not least, you should make safety your priority. We all know how serious injuries from tools like these can be if they don’t operate properly.
 So, in order to stay out of harm’s way make sure you read through other buyers’ reviews that can be found everywhere online. In most cases, you should just type the model and the manufacturer of your chosen tool like [Stanley Fatmax](https://stanley-fatmax.cz/), for one, and a bunch of opinions and experiences will appear on your screen.
 
-**## Final Remarks**
+## **Final Remarks**
 After all, it’s up to you to decide which cordless tools you want to get based on the features they have, your budget, and preferences. Have fun shopping and tell us here what you end up buying.
