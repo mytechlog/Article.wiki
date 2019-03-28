@@ -14,7 +14,7 @@ Understandably, the higher the price the more you’ll get but this in no way me
 Know that all tools aren’t the same. Some of them are larger and heavier than the rest. Therefore, while picking the products suitable for you, think of how long you’ll have to carry them in your hands. In case they are too heavy for you or uncomfortable, you won’t find any pleasure in the job you’re doing. Not to mention that your hands will hurt you more.
 Connected to this, routine tasks like nailing a shelf, for instance that are easy to perform don’t necessarily ask for huge cordless drills. It’s quite the opposite actually.
 
-**## Safety is a Priority**
+## **Safety is a Priority**
 Last but definitely not least, you should make safety your priority. We all know how serious injuries from tools like these can be if they don’t operate properly.
 So, in order to stay out of harm’s way make sure you read through other buyers’ reviews that can be found everywhere online. In most cases, you should just type the model and the manufacturer of your chosen tool like [Stanley Fatmax](https://stanley-fatmax.cz/), for one, and a bunch of opinions and experiences will appear on your screen.
 
